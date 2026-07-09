@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p1",
+    "name": "Ethiopia Yirgacheffe",
+    "origin": "Ethiopia",
+    "roastLevel": "Light",
+    "flavorProfile": ["Floral", "Citrus", "Jasmine"],
+    "price": 22.00,
+    "image": "https://images.unsplash.com/photo-1559525839-b184a4d698c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "A delicate and brightly acidic coffee with distinct floral notes and a sweet citrus finish. Grown at 2000m elevation."
+  },
+  {
+    "id": "p2",
+    "name": "Colombia Supremo",
+    "origin": "Colombia",
+    "roastLevel": "Medium",
+    "flavorProfile": ["Caramel", "Apple", "Chocolate"],
+    "price": 19.50,
+    "image": "https://images.unsplash.com/photo-1587734195503-904fca47e0e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Well-balanced and smooth with a rich caramel sweetness, subtle apple acidity, and a chocolatey finish."
+  },
+  {
+    "id": "p3",
+    "name": "Sumatra Mandheling",
+    "origin": "Indonesia",
+    "roastLevel": "Dark",
+    "flavorProfile": ["Earthy", "Spices", "Cedar"],
+    "price": 24.00,
+    "image": "https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Full-bodied and syrupy with deep earthy notes, subtle spices, and a lingering cedar finish. A bold morning cup."
+  },
+  {
+    "id": "p4",
+    "name": "Guatemala Antigua",
+    "origin": "Guatemala",
+    "roastLevel": "Medium-Dark",
+    "flavorProfile": ["Cocoa", "Spice", "Nutty"],
+    "price": 21.00,
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Rich and complex with a velvety body, featuring dominant cocoa notes, subtle warming spices, and a nutty finish."
+  },
+  {
+    "id": "p5",
+    "name": "Kenya AA",
+    "origin": "Kenya",
+    "roastLevel": "Light-Medium",
+    "flavorProfile": ["Blackberry", "Grapefruit", "Winey"],
+    "price": 26.00,
+    "image": "https://images.unsplash.com/photo-1620189507195-68309c04c4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Renowned for its bright, wine-like acidity and complex berry flavors. A vibrant and juicy cup."
+  },
+  {
+    "id": "p6",
+    "name": "Brazil Cerrado",
+    "origin": "Brazil",
+    "roastLevel": "Medium",
+    "flavorProfile": ["Nutty", "Chocolate", "Mellow"],
+    "price": 18.00,
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "A classic, approachable cup with low acidity, creamy body, and sweet nutty chocolate flavors. Great for espresso."
+  },
+  {
+    "id": "p7",
+    "name": "Costa Rica Tarrazu",
+    "origin": "Costa Rica",
+    "roastLevel": "Light",
+    "flavorProfile": ["Honey", "Citrus", "Milk Chocolate"],
+    "price": 23.50,
+    "image": "https://images.unsplash.com/photo-1558562805-4bf1e2a724eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Crisp and clean with a honeyed sweetness, lively citrus acidity, and a smooth milk chocolate finish."
+  },
+  {
+    "id": "p8",
+    "name": "Midnight Espresso Blend",
+    "origin": "Blend",
+    "roastLevel": "Dark",
+    "flavorProfile": ["Dark Chocolate", "Molasses", "Smoky"],
+    "price": 20.00,
+    "image": "https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Our signature espresso blend. Intense, syrupy, and bittersweet with a thick crema."
+  },
+  {
+    "id": "p9",
+    "name": "Panama Geisha",
+    "origin": "Panama",
+    "roastLevel": "Light",
+    "flavorProfile": ["Jasmine", "Bergamot", "Peach"],
+    "price": 45.00,
+    "image": "https://images.unsplash.com/photo-1518832553480-1768f5c889f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "A rare and extraordinary coffee. Exquisitely floral with tea-like delicacy, bursting with peach and bergamot notes."
+  },
+  {
+    "id": "p10",
+    "name": "Peru Cajamarca",
+    "origin": "Peru",
+    "roastLevel": "Medium",
+    "flavorProfile": ["Almond", "Vanilla", "Plum"],
+    "price": 19.00,
+    "image": "https://images.unsplash.com/photo-1588667504245-c38d2f1be7df?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "A smooth, organic coffee from the Andes. Sweet vanilla aroma, soft almond body, and a hint of plum tartness."
+  },
+  {
+    "id": "p11",
+    "name": "Rwanda Kivu",
+    "origin": "Rwanda",
+    "roastLevel": "Light-Medium",
+    "flavorProfile": ["Orange Blossom", "Black Tea", "Caramel"],
+    "price": 21.50,
+    "image": "https://images.unsplash.com/photo-1613203496942-bb44d2d46e27?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "Bright and aromatic with orange blossom florals, a structured black tea body, and lingering caramel sweetness."
+  },
+  {
+    "id": "p12",
+    "name": "French Roast House Blend",
+    "origin": "Blend",
+    "roastLevel": "Very Dark",
+    "flavorProfile": ["Toasted Walnut", "Cacao", "Smoke"],
+    "price": 17.50,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    "description": "For lovers of intense, traditional dark roasts. Bold, smoky, and robust with virtually no acidity."
+  }
+]

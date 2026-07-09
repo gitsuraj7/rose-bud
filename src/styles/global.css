@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import './variables.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  /* Subtle skeuomorphic noise base */
+  background-image: var(--texture-noise);
+  background-repeat: repeat;
+  background-size: 100px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Base Neumorphic Control Class - reusable */
+.neu-control {
+  background: var(--color-bg);
+  box-shadow: var(--shadow-neu-flat);
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+  color: var(--color-text);
+}
+
+.neu-control:hover {
+  box-shadow: var(--shadow-neu-sm);
+}
+
+.neu-control:active {
+  box-shadow: var(--shadow-neu-inset);
+}
+
+/* Glassmorphic Panel Class */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

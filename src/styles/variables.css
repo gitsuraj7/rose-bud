@@ -1,0 +1,66 @@
+:root {
+  /* Warm Earthy Palette */
+  --color-bg: #E8E2D9; /* Warm beige */
+  --color-shadow-light: #FDFBF7;
+  --color-shadow-dark: #CFC7B8;
+  
+  --color-text: #4A3B32; /* Deep coffee brown */
+  --color-accent: #8C6239; /* Caramel */
+  --color-accent-light: #C49A6C;
+
+  /* Neumorphism Shadows */
+  --shadow-neu-flat: 
+    6px 6px 12px var(--color-shadow-dark), 
+    -6px -6px 12px var(--color-shadow-light);
+  --shadow-neu-inset: 
+    inset 6px 6px 12px var(--color-shadow-dark), 
+    inset -6px -6px 12px var(--color-shadow-light);
+  
+  --shadow-neu-sm: 
+    3px 3px 6px var(--color-shadow-dark), 
+    -3px -3px 6px var(--color-shadow-light);
+  --shadow-neu-sm-inset: 
+    inset 3px 3px 6px var(--color-shadow-dark), 
+    inset -3px -3px 6px var(--color-shadow-light);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(232, 226, 217, 0.6);
+  --glass-border: rgba(253, 251, 247, 0.4);
+  --glass-blur: blur(12px);
+  
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3rem;
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-24: 6rem;
+
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+  
+  /* Skeuomorphic Textures */
+  --texture-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+}
